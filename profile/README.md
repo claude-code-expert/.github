@@ -289,7 +289,7 @@ PRD → TRD → REQUIREMENTS.md → API 명세 → 컴포넌트 명세 → 테�
 
 - **주요 기능**: 드래그 앤 드롭 칸반 보드, 티켓 CRUD, 상태 관리, 우선순위 정렬
 - **개발 방법론**: SDD 전체 워크플로우 — PRD → TRD → REQUIREMENTS.md → API 명세 → 컴포넌트 명세 → 테스트 케이스 → 구현
-- **웹사이트**: [tika-app.vercel.app](https://tika-app.vercel.app/login)
+- **웹사이트**: [tika-app.vercel.app](https://tika-app.vercel.app)
 
 #### [todo-app](https://github.com/claude-code-expert/todo-app) — 칸반 보드 TODO 앱 (6장)
 
@@ -368,6 +368,8 @@ Brewnet의 공식 보일러플레이트 모노레포로, 6개 프로그래밍 �
 
 <img src="https://raw.githubusercontent.com/claude-code-expert/.github/main/profile/assets/mark-4.png" alt="MarkFlow 연관 문서 구조" width="100%" />
 <p align="center"><em>MarkFlow Related Document Structure</em></p>
+
+- **웹사이트**: [markflow-web.vercel.app](https://markflow-web.vercel.app)
 
 
 #### 스타터 템플릿
