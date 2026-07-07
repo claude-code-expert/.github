@@ -51,7 +51,45 @@ For inquiries about the book or projects, please contact brewnet.dev@gmail.com.
 
 ---
 
+### 📝 Changelog
+
+| Date | Change |
+|------|--------|
+| 2026-07-07 | Re-analyzed the `example` repo — updated to Skills 4, Templates 31, Project Docs 8, Engineering Guides 5, References 5 |
+| 2026-07-07 | Added the organization repository list table (with ⭐ Star · 🍴 Fork counts) |
+
+---
+
 ### 📦 Repositories
+
+<sub>⭐ Star · 🍴 Fork counts are a snapshot as of 2026-07-07.</sub>
+
+| Repository | Description | ⭐ Stars | 🍴 Forks |
+|---|---|:---:|:---:|
+| [subagents](https://github.com/claude-code-expert/subagents) | Subagent Squad for planning, review, refactoring, QA, debug, security, and docs | 29 | 5 |
+| [brewnet](https://github.com/claude-code-expert/brewnet) | Self-hosted stack bootstrapper · Docker Compose · one-command setup | 28 | 4 |
+| [example](https://github.com/claude-code-expert/example) | Claude Code config and Markdown example collection | 13 | 8 |
+| [todo-app](https://github.com/claude-code-expert/todo-app) | Ticket + Kanban style TODO app | 9 | 12 |
+| [carve-harness](https://github.com/claude-code-expert/carve-harness) | Harness engineering for projects | 8 | 1 |
+| [tika](https://github.com/claude-code-expert/tika) | TODO application built with SDD | 5 | 2 |
+| [.github](https://github.com/claude-code-expert/.github) | Organization profile (AI-Assisted Development) | 4 | 1 |
+| [chatbot](https://github.com/claude-code-expert/chatbot) | AI chatbot on AWS Bedrock | 4 | 6 |
+| [ui-component](https://github.com/claude-code-expert/ui-component) | Essential frontend UI component collection | 3 | 0 |
+| [spinner-to-kor](https://github.com/claude-code-expert/spinner-to-kor) | Replaces Claude Code spinner messages with meaningful explanations | 2 | 0 |
+| [markdown-editor](https://github.com/claude-code-expert/markdown-editor) | Markdown editor | 1 | 0 |
+| [helloworld](https://github.com/claude-code-expert/helloworld) | Inflearn hands-on Hello World example and prompts | 1 | 0 |
+| [lecture](https://github.com/claude-code-expert/lecture) | Lecture materials | 1 | 0 |
+| [markflow](https://github.com/claude-code-expert/markflow) | Markdown-based knowledge management tool | 1 | 0 |
+| [ohpen](https://github.com/claude-code-expert/ohpen) | Screen overlay presentation highlighter | 0 | 0 |
+| [inflearn-docs](https://github.com/claude-code-expert/inflearn-docs) | Inflearn course hands-on and tutorial doc samples | 0 | 0 |
+| [image-editor](https://github.com/claude-code-expert/image-editor) | Image editing tool | 0 | 0 |
+| [lucky-draw](https://github.com/claude-code-expert/lucky-draw) | Lucky draw web page | 0 | 0 |
+| [markdown](https://github.com/claude-code-expert/markdown) | Markdown editor web app | 0 | 0 |
+| [menupan](https://github.com/claude-code-expert/menupan) | — | 0 | 0 |
+| [claude-code-expert.github.io](https://github.com/claude-code-expert/claude-code-expert.github.io) | Organization landing page | 0 | 0 |
+| [brewnet-boilerplate](https://github.com/claude-code-expert/brewnet-boilerplate) | One-command boilerplate app creation | 0 | 0 |
+| [nodejs](https://github.com/claude-code-expert/nodejs) | Minimal Node.js web app (fork) | 0 | 2 |
+| [java-spring-boot](https://github.com/claude-code-expert/java-spring-boot) | Java Spring Boot on Railway (fork) | 0 | 1 |
 
 #### Book Companion Projects
 
@@ -61,7 +99,7 @@ A collection of project documentation templates and Claude Code configuration ex
 
 - **Contents**: Document templates · Coding conventions · Skills & Hooks examples · Claude Code cheat sheet · Prompt engineering · Context engineering · Harness engineering and subagent descriptions and guide documents
 
-## Skills (3)
+## Skills (4)
 
 Custom AI workflow definition files (`skills/`)
 
@@ -70,6 +108,7 @@ Custom AI workflow definition files (`skills/`)
 | `test-driven-development.md` | RED-GREEN-REFACTOR TDD workflow |
 | `code-reviewer.md` | PR and code quality review (read-only) |
 | `react-component.md` | React component generation based on team conventions |
+| `fable-parity/` | Enforced workflow that runs Opus 4.8 with Fable 5's process and rigor (state machine `phase.sh` + PreToolUse/Stop hooks block stage skipping, includes `install.sh`) |
 
 ## Commands (2)
 
@@ -106,7 +145,7 @@ Path-based coding rules (`.claude/rules/`)
 | `testing.md` | `**/*.test.ts` | AAA pattern, describe/it naming, mock management |
 | `database.md` | `src/models/**/*.ts` | Model definitions, N+1 prevention, pagination, indexes |
 
-## Templates (17)
+## Templates (31)
 
 Reusable configuration templates (`template/`)
 
@@ -127,12 +166,14 @@ Reusable configuration templates (`template/`)
 | | `server-patterns.md` | Server patterns (middleware, validation, errors) |
 | | `git-workflow.md` | Git branch strategy, commits, PRs |
 | | `testing.md` | Test strategy (unit, integration, E2E) |
+| **Language Stacks** | `language/dev-stack-*.md` (8) | FastAPI · Java Spring · JavaScript · Next.js · ORM (Drizzle/JPA/SQLAlchemy) · Python · React · TypeScript dev-stack guides |
+| **Claude Rules** | `claude-rules/` (6) | Path-based rule templates (api-routes, database, frontend, safety, testing + README) |
 | **Other** | `skill-template.md` | Skill writing template |
 | | `settings.json` | settings.json with annotations |
 
-## Project Docs (7)
+## Project Docs (8)
 
-3-tier documentation system + external tool guides (`docs/`)
+3-tier documentation system + external tool guides + real-world examples (`docs/`)
 
 | Tier | File | Description |
 |------|------|-------------|
@@ -143,8 +184,9 @@ Reusable configuration templates (`template/`)
 | External Tools | `SpecKit_Guide.md` | Spec-Driven Development framework |
 | | `SuperClaude_Guide.md` | Claude Code extension (30+ commands) |
 | | `Vercel_Agent_Skills_Guide.md` | 17+ AI agent-compatible skill ecosystem |
+| Real-World Examples | `example/` | Real-world CLAUDE.md examples (Karpathy · Kent Beck · Opus 4.8→Fable 5 operating guide) |
 
-## Engineering Guides (4)
+## Engineering Guides (5)
 
 Advanced learning materials (`guide/`)
 
@@ -154,8 +196,9 @@ Advanced learning materials (`guide/`)
 | `context-engineering-guide.md` | Designing the full context that AI sees |
 | `harness-engineering-guide.md` | Agent quality assurance structure (Hooks, Rules, auto-verification) |
 | `claude-code-hooks-guide.md` | Hooks system details (timing, env vars, matchers) |
+| `docker-deployment.md` | Docker image build and deployment guide |
 
-## References (4)
+## References (5)
 
 Cheat sheets & CLI commands
 
@@ -165,6 +208,7 @@ Cheat sheets & CLI commands
 | `claude-code-unshipped` | 23 unreleased features analysis based on npm source (HTML/MD) |
 | `git_cli.md` | Essential and advanced Git commands |
 | `postgres_cli.md` | PostgreSQL connection, management, CRUD, backup commands |
+| `postgres/postgres-commands.md` | Detailed PostgreSQL terminal command guide |
 
 ## Practical Tips (3)
 

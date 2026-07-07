@@ -51,7 +51,45 @@
 
 ---
 
+### 📝 수정 내역
+
+| 날짜 | 수정 사항 |
+|------|-----------|
+| 2026-07-07 | `example` 리포 재분석 반영 — Skills 4개, Templates 31개, Project Docs 8개, Engineering Guides 5개, References 5개로 갱신 |
+| 2026-07-07 | 조직 리포지토리 목록 테이블 추가 (⭐ Star · 🍴 Fork 수 포함) |
+
+---
+
 ### 📦 레포지토리
+
+<sub>⭐ Star · 🍴 Fork 수는 2026-07-07 기준 스냅샷입니다.</sub>
+
+| 리포지토리 | 설명 | ⭐ Stars | 🍴 Forks |
+|---|---|:---:|:---:|
+| [subagents](https://github.com/claude-code-expert/subagents) | 개발 계획·리뷰·리팩터링·QA·디버그·보안·문서 작성 Subagent Squad | 29 | 5 |
+| [brewnet](https://github.com/claude-code-expert/brewnet) | 셀프호스팅 스택 부트스트래퍼 · Docker Compose · 원커맨드 구축 | 28 | 4 |
+| [example](https://github.com/claude-code-expert/example) | 클로드 코드 설정 및 마크다운 예제 모음 | 13 | 8 |
+| [todo-app](https://github.com/claude-code-expert/todo-app) | 티켓+칸반 스타일 TODO 앱 | 9 | 12 |
+| [carve-harness](https://github.com/claude-code-expert/carve-harness) | 프로젝트용 하네스 엔지니어링 | 8 | 1 |
+| [tika](https://github.com/claude-code-expert/tika) | SDD 방식으로 개발하는 TODO 애플리케이션 | 5 | 2 |
+| [.github](https://github.com/claude-code-expert/.github) | 조직 프로필 (AI-Assisted Development) | 4 | 1 |
+| [chatbot](https://github.com/claude-code-expert/chatbot) | AWS Bedrock 기반 AI 챗봇 | 4 | 6 |
+| [ui-component](https://github.com/claude-code-expert/ui-component) | Frontend UI 필수 컴포넌트 모음 | 3 | 0 |
+| [spinner-to-kor](https://github.com/claude-code-expert/spinner-to-kor) | Claude Code 스피너 메시지 한글 설명 치환 | 2 | 0 |
+| [markdown-editor](https://github.com/claude-code-expert/markdown-editor) | 마크다운 에디터 | 1 | 0 |
+| [helloworld](https://github.com/claude-code-expert/helloworld) | 인프런 실습 Hello World 기본 예제 및 프롬프트 | 1 | 0 |
+| [lecture](https://github.com/claude-code-expert/lecture) | 강의 자료 | 1 | 0 |
+| [markflow](https://github.com/claude-code-expert/markflow) | 마크다운 에디터 기반 지식 관리 툴 | 1 | 0 |
+| [ohpen](https://github.com/claude-code-expert/ohpen) | 스크린 오버레이 프리젠테이션 하이라이터 | 0 | 0 |
+| [inflearn-docs](https://github.com/claude-code-expert/inflearn-docs) | 인프런 강의 실습 및 튜토리얼 문서 샘플 | 0 | 0 |
+| [image-editor](https://github.com/claude-code-expert/image-editor) | 이미지 편집 도구 | 0 | 0 |
+| [lucky-draw](https://github.com/claude-code-expert/lucky-draw) | 럭키 드로우 웹 페이지 | 0 | 0 |
+| [markdown](https://github.com/claude-code-expert/markdown) | 마크다운 에디터 웹앱 | 0 | 0 |
+| [menupan](https://github.com/claude-code-expert/menupan) | — | 0 | 0 |
+| [claude-code-expert.github.io](https://github.com/claude-code-expert/claude-code-expert.github.io) | 조직 랜딩 페이지 | 0 | 0 |
+| [brewnet-boilerplate](https://github.com/claude-code-expert/brewnet-boilerplate) | 원커맨드 보일러플레이트 앱 생성 | 0 | 0 |
+| [nodejs](https://github.com/claude-code-expert/nodejs) | 미니멀 Node.js 웹 앱 (fork) | 0 | 2 |
+| [java-spring-boot](https://github.com/claude-code-expert/java-spring-boot) | Java Spring Boot on Railway (fork) | 0 | 1 |
 
 #### 책 예제 프로젝트
 
@@ -61,7 +99,7 @@
 
 - **주요 내용**: 문서 템플릿 · 코딩 컨벤션 · 스킬 & 훅 예제 · Claude Code 치트시트 · 프롬프트 엔지니어링 · 컨텍스트 엔지니어링 · 하네스 엔지니어링 및 서브에이전트에 대한 설명과 가이드 문서들을 제공
 
-## Skills (3개)
+## Skills (4개)
 
 커스텀 AI 워크플로우 정의 파일 (`skills/`)
 
@@ -70,6 +108,7 @@
 | `test-driven-development.md` | RED-GREEN-REFACTOR TDD 워크플로우 |
 | `code-reviewer.md` | PR 및 코드 품질 리뷰 (읽기 전용) |
 | `react-component.md` | 팀 컨벤션 기반 React 컴포넌트 생성 |
+| `fable-parity/` | Opus 4.8을 Fable 5 절차·성능으로 운용하는 강제형 워크플로우 (상태머신 `phase.sh` + PreToolUse/Stop 훅으로 단계 이탈 차단, `install.sh` 포함) |
 
 ## Commands (2개)
 
@@ -106,7 +145,7 @@
 | `testing.md` | `**/*.test.ts` | AAA 패턴, describe/it 네이밍, Mock 관리 |
 | `database.md` | `src/models/**/*.ts` | 모델 정의, N+1 방지, 페이지네이션, 인덱스 |
 
-## 템플릿 (17개)
+## 템플릿 (31개)
 
 재사용 가능한 설정 템플릿 (`template/`)
 
@@ -127,12 +166,14 @@
 | | `server-patterns.md` | 서버 패턴 (미들웨어, 검증, 에러) |
 | | `git-workflow.md` | Git 브랜치 전략, 커밋, PR |
 | | `testing.md` | 테스트 전략 (단위, 통합, E2E) |
+| **언어 스택** | `language/dev-stack-*.md` (8종) | FastAPI · Java Spring · JavaScript · Next.js · ORM(Drizzle/JPA/SQLAlchemy) · Python · React · TypeScript 개발 스택 가이드 |
+| **Claude 규칙** | `claude-rules/` (6종) | 경로 기반 규칙 템플릿 (api-routes, database, frontend, safety, testing + README) |
 | **기타** | `skill-template.md` | 스킬 작성 템플릿 |
 | | `settings.json` | settings.json 주석 포함 예제 |
 
-## 프로젝트 문서 (7개)
+## 프로젝트 문서 (8개)
 
-3계층 문서 체계 + 외부 도구 가이드 (`docs/`)
+3계층 문서 체계 + 외부 도구 가이드 + 실전 예제 (`docs/`)
 
 | 계층 | 파일 | 설명 |
 |------|------|------|
@@ -143,8 +184,9 @@
 | 외부 도구 | `SpecKit_Guide.md` | Spec-Driven Development 프레임워크 |
 | | `SuperClaude_Guide.md` | Claude Code 전용 확장 (30+ 명령어) |
 | | `Vercel_Agent_Skills_Guide.md` | 17+ AI 에이전트 호환 스킬 생태계 |
+| 실전 예제 | `example/` | 실전 CLAUDE.md 예제 (Karpathy · Kent Beck · Opus 4.8→Fable 5 운용 지침) |
 
-## 엔지니어링 가이드 (4개)
+## 엔지니어링 가이드 (5개)
 
 심화 학습 자료 (`guide/`)
 
@@ -154,8 +196,9 @@
 | `context-engineering-guide.md` | AI가 보는 전체 맥락 설계 방법 |
 | `harness-engineering-guide.md` | 에이전트 품질 보증 구조 (Hooks, Rules, 자동 검증) |
 | `claude-code-hooks-guide.md` | Hooks 시스템 상세 (타이밍, 환경변수, 매처) |
+| `docker-deployment.md` | Docker 이미지 빌드 및 배포 가이드 |
 
-## 레퍼런스 (4개)
+## 레퍼런스 (5개)
 
 치트시트 & CLI 명령어
 
@@ -165,6 +208,7 @@
 | `claude-code-unshipped` | npm 소스 기반 23개 미출시 기능 분석 (HTML/MD) |
 | `git_cli.md` | Git 필수/고급 명령어 모음 |
 | `postgres_cli.md` | PostgreSQL 접속, 관리, CRUD, 백업 명령어 |
+| `postgres/postgres-commands.md` | PostgreSQL 터미널 명령어 상세 가이드 |
 
 ## 실전 팁 (3개)
 
